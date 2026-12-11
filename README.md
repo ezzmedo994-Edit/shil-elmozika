@@ -8,7 +8,7 @@ Drop in an audio or video file and get the voice back with the music bed removed
 
 Open the notebook in Google Colab and press Run all:
 
-https://colab.research.google.com/github/ezzmedo994-Edit/shil-elmozika/blob/main/shil-elmozika-colab.ipynb
+https://colab.research.google.com/github/ezzmedo994-Edit/shil-elmozika/blob/main/shil-elmozika.ipynb
 
 - Model: htdemucs (Demucs v4), open source.
 - Upload only, no links, no accounts, no payments.
